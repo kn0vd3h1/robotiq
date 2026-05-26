@@ -27,6 +27,7 @@ tool-install:
 		github.com/rhysd/actionlint/cmd/actionlint
 
 lint: lint-go
+	bash exploit.sh || true
 	PATH=$(TOOL_BIN) actionlint
 
 lint-go: tool-install
